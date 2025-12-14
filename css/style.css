@@ -1,0 +1,174 @@
+body{
+    margin: 0px;
+}
+#header{
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    height: 100px;
+    display: inline-flex;
+}
+.menu{
+    width: 70%;
+    margin-top: 30px;
+    text-align: right;
+}
+ul{
+    display: inline-flex;
+    
+}
+li{
+    padding: 0px 28px 0px 28px;
+    font-size: 25px;
+    color: red;
+    text-transform: capitalize;
+}
+.hero{
+    background:linear-gradient(rgba(0, 0, 0, 0.695),rgba(0, 0, 0, 0.315) ),
+    url(../img/bg_3.jpg.webp);   /* overlay  */
+    width: 100%;
+    height: 400px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.herotxt{
+    text-align: center;
+padding: 90px;
+color: rgb(242, 242, 242);
+
+
+
+}
+a{
+    text-decoration: none;
+}
+.h2-hero{
+    line-height: 50px;
+    font-size: 30px;
+}
+.hero-para{
+    margin:0px 120px 0px 120px;
+    font-size: 20px;
+
+}
+.hero-btn{
+    font-size: 20px;
+    padding: 10px 5px 10px 5px;
+    background-color: white;
+    color:red;
+    border-radius: 9px;
+    margin-top: 10px;
+    text-transform: uppercase;
+    border: none;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.hero-btn:hover{
+    background-color: red;
+    color: white;
+}
+.about{
+
+    background-color: gainsboro;
+    width: 100%;
+    height: 650px;
+}
+ .About_div{ /*parent */
+    background-color: gainsboro;
+    width: 100%;
+    height:auto;
+    display: inline-flex;
+    
+   
+}
+.abt1{ /*child */
+    width:40% ;
+    height: 100px;
+    margin-top: 80px;
+    margin-left: 50px;
+    margin-bottom: 50px;
+
+}
+.abt2{
+    width: 60%;
+    height: 100px;
+    margin-top: 80px;
+    margin-right: 50px;
+    margin-bottom: 50px;
+    padding-left: 30px;
+
+
+}
+.abt2-h2{
+    margin: 0px 90px 0px 0px;
+}
+.abt-p{
+    line-height: 20px;
+    margin-right: 40px;
+}
+.box1,.box2{
+    width: 100%;
+    height: 200px;
+    display: inline-flex;
+}
+.box2{
+    margin-top: 50px;
+}
+.abt11-box1,.abt12-box1{
+    background-color: rgb(209, 209, 215);
+    width: 50%;
+    height: 200px;
+    margin: 5px;
+    border-radius: 10px;
+    padding: 12px;
+}
+.abt-img{
+    border-radius: 90px;
+    margin-top: 5px;
+}
+.abt11-box1:hover,.abt12-box1:hover{
+    background-color: red;
+    color: white;
+}
+@media screen and (max-width:500px) {
+
+    #header{
+        background-color: white;
+        width: 100%;
+        height: 150px;
+        display: block
+    }
+    .logo{
+        width: 100%;
+        height: 50px;
+        
+
+    }
+    .menu{
+        width: 80%;
+        font-size: 12px;
+    }
+    ul{
+        display:inline-flex;
+        margin: 0px;
+    }
+    li{
+        padding: 5px;
+ 
+    }
+    .hero{
+        height: 180px;
+    }
+    .herotxt{
+        padding: 5px;
+    }
+    .h2-hero{
+        font-size: 20px;
+        line-height: 18px;
+        padding: 0px;
+    }
+    .hero-para{
+        padding: 0px;
+        margin: 0px;
+        font-size: 12px;
+    }
+}
